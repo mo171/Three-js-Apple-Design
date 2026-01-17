@@ -5,7 +5,7 @@ function Hero() {
 
   useEffect(() => {
     if (videoRef.current) {
-      videoRef.current.play();
+      videoRef.current.playbackRate = 2;
     }
   }, []);
 
